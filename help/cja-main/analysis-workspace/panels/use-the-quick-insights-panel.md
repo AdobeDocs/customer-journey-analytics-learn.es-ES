@@ -55,4 +55,4 @@ Aprenda a responder preguntas comerciales de forma rápida y sencilla mediante e
 
 Para obtener más información, consulte la [documentación](https://experienceleague.adobe.com/es/docs/analytics-platform/using/cja-workspace/panels/quickinsight){target="_blank"}.
 
->[!VIDEO](https://video.tv.adobe.com/v/3457905/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3505751/?captions=spa&learn=on)
