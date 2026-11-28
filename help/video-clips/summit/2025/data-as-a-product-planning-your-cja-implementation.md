@@ -28,5 +28,5 @@ ht-degree: 0%
 Obtenga información sobre cómo tratar los datos como un producto en su implementación de Customer Journey Analytics, centrándose en las canalizaciones de datos, la activación y los casos de uso descendentes.
 
 <!-- 62_S113_3442460_59_data-as-a-product-planning-your-cja-implementation -->
->[!VIDEO](https://video.tv.adobe.com/v/3458332/?learn=on&enablevpops=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508759/?captions=spa&learn=on&enablevpops=true)
 
